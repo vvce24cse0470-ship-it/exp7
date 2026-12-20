@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout Source Code') {
             steps {
-                echo 'Pulling code from Git repository...'
+                echo 'Pulling code from Git repository...' 
                 checkout scm
             }
         }
